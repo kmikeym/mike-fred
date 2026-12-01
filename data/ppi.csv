@@ -22,3 +22,4 @@ date,value,notes,pulse,hours
 2026-09-01,93.75,All 31 days tracked, against 81% coverage in July. The decline is measured rather than an artifact of missing data. Possible correlation to explore against rising PHI,75,159.1
 2026-10-01,93.75,Unchanged from August, measured on full coverage with all 30 days tracked. Tracked hours fell from 159 to 141.,75,140.6
 2026-11-01,93.75,All 31 days tracked. Pulse held at 75 for the third month while tracked hours fell from 141 to 125.,75,124.6
+2026-12-01,95.00,Pulse 76 after three months at 75. All 30 days tracked; hours up from 124.6 to 163.7.,76,163.7
